@@ -26,6 +26,8 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
+
+
 // Routes
 app.use("/api/auth", authRoutes);
 app.use("/api/login", authRoutes);
@@ -36,6 +38,16 @@ app.use("/api/review", reviewRoutes);
 app.use("/api/user", userRoutes);
 app.use("/api/favorites", favoriteRoutes);
 app.use("/api/admin", adminRoutes);
+
+
+// Health check
+app.get("/", (req, res) => {
+  res.json({
+    success: true,
+    message: "PG Finder API is running"
+  });
+});
+
 // Start Server
 const PORT = process.env.PORT || 5000;
 
