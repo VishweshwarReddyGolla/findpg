@@ -1,0 +1,570 @@
+/* =========================
+   Main Container
+========================= */
+
+.mypgs-container {
+  min-height: 100vh;
+  padding: 35px 6%;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+
+/* =========================
+   Back Button
+========================= */
+
+.back-dashboard-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  border: none;
+  background: white;
+  color: #334155;
+
+  padding: 11px 18px;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.08);
+
+  transition: all 0.25s ease;
+}
+
+.back-dashboard-btn:hover {
+  background: #2563eb;
+  color: white;
+
+  transform: translateX(-3px);
+
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+}
+
+
+/* =========================
+   Header
+========================= */
+
+.mypgs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin: 35px 0;
+
+  gap: 20px;
+}
+
+.mypgs-header h1 {
+  margin: 0;
+
+  font-size: 36px;
+  font-weight: 750;
+
+  color: #0f172a;
+}
+
+.mypgs-header p {
+  margin-top: 8px;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+.pg-count {
+  background: #eff6ff;
+  color: #2563eb;
+
+  padding: 10px 18px;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+/* =========================
+   PG Grid
+========================= */
+
+.mypgs-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(300px, 1fr));
+
+  gap: 28px;
+}
+
+
+/* =========================
+   PG Card
+========================= */
+
+.mypg-card {
+  background: white;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 5px 20px rgba(15, 23, 42, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.mypg-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+
+/* =========================
+   Image
+========================= */
+
+.mypg-image-wrapper {
+  position: relative;
+
+  height: 220px;
+
+  overflow: hidden;
+}
+
+.mypg-image-wrapper img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+.mypg-card:hover
+.mypg-image-wrapper img {
+  transform: scale(1.06);
+}
+
+
+/* Gender Badge */
+
+.gender-badge {
+  position: absolute;
+
+  top: 14px;
+  right: 14px;
+
+  padding: 7px 12px;
+
+  background: rgba(15, 23, 42, 0.85);
+
+  color: white;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  text-transform: capitalize;
+
+  backdrop-filter: blur(6px);
+}
+
+
+/* =========================
+   Details
+========================= */
+
+.mypg-details {
+  padding: 22px;
+}
+
+.mypg-details h3 {
+  margin: 0;
+
+  font-size: 21px;
+
+  color: #0f172a;
+}
+
+.location {
+  margin: 8px 0 20px;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+
+/* =========================
+   PG Information
+========================= */
+
+.pg-info {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+
+  margin-bottom: 16px;
+}
+
+.pg-info div {
+  padding: 12px;
+
+  background: #f8fafc;
+
+  border-radius: 10px;
+}
+
+.pg-info span {
+  display: block;
+
+  font-size: 11px;
+
+  color: #64748b;
+
+  margin-bottom: 5px;
+}
+
+.pg-info strong {
+  font-size: 16px;
+
+  color: #0f172a;
+}
+
+
+/* =========================
+   Rating
+========================= */
+
+.rating {
+  display: inline-flex;
+
+  padding: 7px 12px;
+
+  border-radius: 20px;
+
+  background: #fffbeb;
+
+  color: #b45309;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  margin-bottom: 18px;
+}
+
+
+/* =========================
+   Buttons
+========================= */
+
+.btn-group {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr 1fr;
+
+  gap: 8px;
+}
+
+.btn-group a,
+.btn-group button {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 8px;
+
+  border-radius: 9px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+
+/* View */
+
+.view-btn {
+  background: #eff6ff;
+
+  color: #2563eb;
+
+  border: 1px solid #dbeafe;
+}
+
+.view-btn:hover {
+  background: #2563eb;
+
+  color: white;
+}
+
+
+/* Edit */
+
+.edit-btn {
+  background: #f0fdf4;
+
+  color: #16a34a;
+
+  border: 1px solid #dcfce7;
+}
+
+.edit-btn:hover {
+  background: #16a34a;
+
+  color: white;
+}
+
+
+/* Delete */
+
+.delete-btn {
+  background: #fef2f2;
+
+  color: #dc2626;
+
+  border: 1px solid #fee2e2;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+
+  color: white;
+}
+
+
+/* =========================
+   Empty State
+========================= */
+
+.empty-pgs {
+  max-width: 550px;
+
+  margin: 80px auto;
+
+  padding: 55px 30px;
+
+  text-align: center;
+
+  background: white;
+
+  border-radius: 20px;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.empty-icon {
+  font-size: 55px;
+
+  margin-bottom: 15px;
+}
+
+.empty-pgs h2 {
+  color: #0f172a;
+
+  margin-bottom: 8px;
+}
+
+.empty-pgs p {
+  color: #64748b;
+
+  margin-bottom: 25px;
+}
+
+.add-first-pg {
+  display: inline-block;
+
+  padding: 12px 20px;
+
+  background: #2563eb;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 10px;
+
+  font-weight: 600;
+
+  transition: 0.25s;
+}
+
+.add-first-pg:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   Loading / Error
+========================= */
+
+.mypgs-message {
+  min-height: 70vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: #64748b;
+}
+
+.error-message {
+  color: #dc2626;
+}
+
+
+/* Spinner */
+
+.spinner {
+  width: 38px;
+  height: 38px;
+
+  border: 4px solid #e2e8f0;
+
+  border-top-color: #2563eb;
+
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+
+  margin-bottom: 15px;
+}
+
+@keyframes spin {
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 768px) {
+
+  .mypgs-container {
+    padding: 25px 20px;
+  }
+
+  .mypgs-header {
+    margin: 28px 0;
+
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .mypgs-header h1 {
+    font-size: 30px;
+  }
+
+  .mypgs-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+  }
+
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 560px) {
+
+  .mypgs-container {
+    padding: 20px 15px;
+  }
+
+  .back-dashboard-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .mypgs-header {
+    margin: 25px 0;
+  }
+
+  .mypgs-header h1 {
+    font-size: 27px;
+  }
+
+  .mypgs-header p {
+    font-size: 13px;
+  }
+
+  .mypgs-grid {
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+  .mypg-image-wrapper {
+    height: 210px;
+  }
+
+  .mypg-details {
+    padding: 18px;
+  }
+
+  .mypg-details h3 {
+    font-size: 19px;
+  }
+
+  .btn-group {
+    grid-template-columns:
+      1fr 1fr 1fr;
+  }
+
+  .btn-group a,
+  .btn-group button {
+    font-size: 12px;
+    padding: 10px 5px;
+  }
+
+}

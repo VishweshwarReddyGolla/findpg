@@ -1,0 +1,121 @@
+.addpg-container {
+  min-height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.addpg-card {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 35px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.addpg-card h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0d6efd;
+}
+
+.addpg-card form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.addpg-card input,
+.addpg-card select,
+.addpg-card textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.addpg-card input:focus,
+.addpg-card select:focus,
+.addpg-card textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.2);
+}
+
+.addpg-card textarea {
+  resize: vertical;
+  min-height: 120px;
+  grid-column: 1 / 3;
+}
+
+input[type="file"] {
+  grid-column: 1 / 3;
+  border: 2px dashed #0d6efd;
+  background: #f8fbff;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.preview-container {
+  grid-column: 1 / 3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.preview-container img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+}
+
+.addpg-card button {
+  grid-column: 1 / 3;
+  padding: 15px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.addpg-card button:hover {
+  background: #084298;
+}
+
+.addpg-card button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .addpg-card form {
+    grid-template-columns: 1fr;
+  }
+
+  .addpg-card textarea,
+  .preview-container,
+  input[type="file"],
+  .addpg-card button {
+    grid-column: auto;
+  }
+
+  .preview-container {
+    justify-content: center;
+  }
+
+  .preview-container img {
+    width: 100px;
+    height: 80px;
+  }
+}

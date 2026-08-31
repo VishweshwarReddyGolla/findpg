@@ -1,0 +1,227 @@
+.owner-dashboard{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+}
+
+.owner-dashboard h1{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.welcome{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#555;
+
+}
+
+.stats-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h2{
+
+    font-size:40px;
+
+    color:#0d6efd;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    color:#666;
+
+}
+
+/* =========================
+   Dashboard Buttons
+========================= */
+
+.dashboard-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.dashboard-btn {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-width: 170px;
+  padding: 14px 22px;
+
+  border-radius: 12px;
+
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+/* Add PG */
+
+.add-pg-btn {
+  background: #2563eb;
+  color: white;
+
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+}
+
+.add-pg-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+
+/* My PGs */
+
+.my-pgs-btn {
+  background: #ffffff;
+  color: #1e293b;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.my-pgs-btn:hover {
+  background: #f8fafc;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =========================
+   Booking Request Button
+========================= */
+
+.booking-request-btn {
+  background: #111827;
+  color: white;
+
+  box-shadow: 0 7px 20px rgba(17, 24, 39, 0.25);
+}
+
+.booking-request-btn:hover {
+  background: #1f2937;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 28px rgba(17, 24, 39, 0.35);
+}
+
+
+/* Pending Booking Badge */
+
+.booking-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 24px;
+  height: 24px;
+
+  padding: 0 7px;
+
+  border-radius: 50px;
+
+  background: #ef4444;
+  color: white;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  box-shadow: 0 3px 8px rgba(239, 68, 68, 0.35);
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 600px) {
+
+  .dashboard-buttons {
+    flex-direction: column;
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .dashboard-btn {
+    width: 100%;
+    max-width: 360px;
+  }
+
+}
+
+.loading,
+
+.error{
+
+    text-align:center;
+
+    margin-top:100px;
+
+}

@@ -1,0 +1,121 @@
+.owner-bookings {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.owner-bookings h1 {
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 35px;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 25px;
+}
+
+.booking-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.booking-card:hover {
+  transform: translateY(-5px);
+}
+
+.booking-card h2 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.booking-card p {
+  margin: 10px 0;
+  color: #555;
+  line-height: 1.5;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background: #ffc107;
+  color: black;
+}
+
+.status.approved {
+  background: #198754;
+}
+
+.status.rejected {
+  background: #dc3545;
+}
+
+.status.completed {
+  background: #0d6efd;
+}
+
+.status.cancelled {
+  background: #6c757d;
+}
+
+.button-group {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.approve-btn {
+  background: #198754;
+}
+
+.approve-btn:hover {
+  background: #146c43;
+}
+
+.reject-btn {
+  background: #dc3545;
+}
+
+.reject-btn:hover {
+  background: #bb2d3b;
+}
+
+.loading,
+.error {
+  text-align: center;
+  margin-top: 80px;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+}
