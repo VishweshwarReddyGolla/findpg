@@ -39,7 +39,7 @@ function Favorites() {
       }
 
       const response = await axios.get(
-        "http://localhost:5000/api/favorites",
+        "https://findpg-vub8.onrender.com/api/favorites",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -90,7 +90,7 @@ function Favorites() {
       setRemoveLoading(favoriteId);
 
       const response = await axios.delete(
-        `http://localhost:5000/api/favorites/${favoriteId}`,
+        `https://findpg-vub8.onrender.com/api/favorites/${favoriteId}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -208,7 +208,7 @@ function Favorites() {
                 <img
                   src={
                     pg?.images?.length > 0
-                      ? `http://localhost:5000/${pg.images[0]}`
+                      ? `https://findpg-vub8.onrender.com/${pg.images[0]}`
                       : "https://via.placeholder.com/350x220"
                   }
                   alt={pg?.name || "PG"}

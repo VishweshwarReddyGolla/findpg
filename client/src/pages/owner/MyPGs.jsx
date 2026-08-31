@@ -24,7 +24,7 @@ function MyPGs() {
       const token = localStorage.getItem("token");
 
       const response = await axios.delete(
-        `http://localhost:5000/api/pgs/${id}`,
+        `https://findpg-vub8.onrender.com/api/pgs/${id}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -59,7 +59,7 @@ function MyPGs() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          "http://localhost:5000/api/pgs/my-pgs",
+          "https://findpg-vub8.onrender.com/api/pgs/my-pgs",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -180,7 +180,7 @@ function MyPGs() {
                 <img
                   src={
                     pg.images?.length > 0
-                      ? `http://localhost:5000/${pg.images[0]}`
+                      ? `https://findpg-vub8.onrender.com/${pg.images[0]}`
                       : "https://via.placeholder.com/500x300?text=No+Image"
                   }
                   alt={pg.name}

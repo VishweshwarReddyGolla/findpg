@@ -22,7 +22,7 @@ function OwnerDashboard() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          "http://localhost:5000/api/dashboard/owner",
+          "https://findpg-vub8.onrender.com/api/dashboard/owner",
           {
             headers: {
               Authorization: `Bearer ${token}`,

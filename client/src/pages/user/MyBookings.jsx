@@ -25,7 +25,7 @@ function MyBookings() {
       }
 
       const response = await axios.get(
-        "http://localhost:5000/api/booking/my-bookings",
+        "https://findpg-vub8.onrender.com/api/booking/my-bookings",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -63,7 +63,7 @@ function MyBookings() {
       setCancelLoading(bookingId);
 
       const response = await axios.patch(
-        `http://localhost:5000/api/booking/${bookingId}/cancel`,
+        `https://findpg-vub8.onrender.com/api/booking/${bookingId}/cancel`,
         {},
         {
           headers: {
@@ -183,7 +183,7 @@ function MyBookings() {
                 <img
                   src={
                     booking.pg?.images?.length > 0
-                      ? `http://localhost:5000/${booking.pg.images[0]}`
+                      ? `https://findpg-vub8.onrender.com/${booking.pg.images[0]}`
                       : "https://via.placeholder.com/350x220"
                   }
                   alt={

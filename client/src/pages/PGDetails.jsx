@@ -15,7 +15,7 @@ function PGDetails() {
     const fetchPG = async () => {
       try {
         const response = await axios.get(
-          `http://localhost:5000/api/pgs/${id}`
+          `https://findpg-vub8.onrender.com/api/pgs/${id}`
         );
 
         setPg(response.data.pg);
@@ -46,7 +46,7 @@ function PGDetails() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/favorites/add",
+        "https://findpg-vub8.onrender.com/api/favorites/add",
         {
           pgId: pgs._id,
         },
@@ -85,7 +85,7 @@ function PGDetails() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/booking/create",
+        "https://findpg-vub8.onrender.com/api/booking/create",
         {
           pgId: pgs._id,
         },
@@ -160,7 +160,7 @@ function PGDetails() {
           <img
             src={
               pgs.images?.length > 0
-                ? `http://localhost:5000/${pgs.images[0]}`
+                ? `https://findpg-vub8.onrender.com/${pgs.images[0]}`
                 : "https://via.placeholder.com/800x550?text=No+Image"
             }
             alt={pgs.name}
@@ -188,7 +188,7 @@ function PGDetails() {
 
               <img
                 key={index}
-                src={`http://localhost:5000/${image}`}
+                src={`https://findpg-vub8.onrender.com/${image}`}
                 alt={`${pgs.name} ${index + 1}`}
                 className="thumbnail-image"
               />

@@ -101,7 +101,7 @@ function AddPG() {
 
       const response = await axios.post(
 
-        "http://localhost:5000/api/pgs/add",
+        "https://findpg-vub8.onrender.com/api/pgs/add",
 
         data,
 

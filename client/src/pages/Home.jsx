@@ -14,7 +14,7 @@
 //   const fetchPGs = async () => {
 //     try {
 //       const response = await axios.get(
-//         "http://localhost:5000/api/pgs"
+//         "https://findpg-vub8.onrender.com/api/pgs"
 //       );
 
 //       const allPGs = response.data.pgs;
@@ -123,7 +123,7 @@
 //               <PGCard
 //                 key={pg._id}
 //                 id={pg._id}
-//                 image={`http://localhost:5000/${pg.images[0]}`}
+//                 image={`https://findpg-vub8.onrender.com/${pg.images[0]}`}
 //                 name={pg.name}
 //                 location={pg.location}
 //                 rent={pg.rent}
@@ -143,7 +143,7 @@
 // }
 
 // export default Home;
-
+import API_URL from "../api";
 import "./Home.css";
 import PGCard from "../components/PGCard";
 import { useEffect, useRef, useState } from "react";
@@ -162,8 +162,9 @@ function Home() {
     const fetchPGs = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/pgs"
+          `${API_URL}/api/pgs`
         );
+        
 
         const allPGs = response.data.pgs;
 
@@ -425,7 +426,7 @@ function Home() {
                   id={pg._id}
                   image={
                     pg.images?.length > 0
-                      ? `http://localhost:5000/${pg.images[0]}`
+                      ? `${API_URL}/${pg.images[0]}`
                       : "/placeholder-pg.jpg"
                   }
                   name={pg.name}

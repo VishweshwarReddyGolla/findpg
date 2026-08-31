@@ -16,7 +16,7 @@ function OwnerBookings() {
       const token = localStorage.getItem("token");
 
       const response = await axios.get(
-        "http://localhost:5000/api/booking/owner-bookings",
+        "https://findpg-vub8.onrender.com/api/booking/owner-bookings",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -38,7 +38,7 @@ function OwnerBookings() {
       const token = localStorage.getItem("token");
 
       const response = await axios.patch(
-        `http://localhost:5000/api/booking/${bookingId}/status`,
+        `https://findpg-vub8.onrender.com/api/booking/${bookingId}/status`,
         {
           status,
         },

@@ -32,7 +32,7 @@ function EditPG() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          `http://localhost:5000/api/pgs/${id}`,
+          `https://findpg-vub8.onrender.com/api/pgs/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -92,7 +92,7 @@ function EditPG() {
       const token = localStorage.getItem("token");
 
       await axios.put(
-        `http://localhost:5000/api/pgs/${id}`,
+        `https://findpg-vub8.onrender.com/api/pgs/${id}`,
         {
           ...formData,
 
